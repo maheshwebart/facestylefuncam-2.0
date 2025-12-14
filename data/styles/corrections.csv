@@ -1,0 +1,5 @@
+id,name,prompt,icon,gender
+cr1,Brighten Face,"brighten the person's face for a more vibrant look",BrightenFaceIcon,unisex
+cr2,Remove Blemishes,"remove any blemishes or imperfections from the skin for a smoother complexion",RemoveBlemishesIcon,unisex
+cr3,Whiten Teeth,"subtly whiten the person's teeth if they are smiling",WhitenTeethIcon,unisex
+cr4,Reduce Wrinkles,"soften and reduce the appearance of wrinkles for a more youthful look",ReduceWrinklesIcon,unisex

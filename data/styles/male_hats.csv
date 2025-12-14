@@ -1,0 +1,7 @@
+id,name,prompt,icon,gender,category
+haM01,Classic Baseball Cap,"Generate a photorealistic classic baseball cap for a man. Align naturally on head; match the face angle, tone, and lighting of uploaded image. Solid color (navy or black) with curved brim, smooth matte fabric. No text or logos.",BaseballCapMaleIcon,male,Hats
+haM02,Flat Cap,"Generate a photorealistic wool flat cap for a man. Align on head; match perspective and lighting. Tweed or grey textured fabric with short brim, soft crown. Natural forehead shadow. No text or logos.",FlatCapMaleIcon,male,Hats
+haM03,Fedora Hat,"Generate a photorealistic fedora hat for a man. Align centered on head; match lighting. Medium brim with pinched crown, felt texture in charcoal or tan. Soft shadow along brow. No text or logos.",FedoraHatMaleIcon,male,Hats
+haM04,Bucket Hat,"Generate a photorealistic cotton bucket hat for a man. Align on head; match tone and lighting. Casual fit with downward brim, plain color (olive or beige). No text or logos.",BucketHatMaleIcon,male,Hats
+haM05,Beanie Cap,"Generate a photorealistic knitted beanie for a man. Align over head snugly; match tone and lighting. Ribbed wool texture in dark grey or navy, natural head contour. No text or logos.",BeanieHatMaleIcon,male,Hats
+haM06,Cowboy Hat,"Generate a photorealistic cowboy hat for a man. Align naturally on head; match lighting. Curved brim with high crown, felt or leather material in tan/brown. Realistic shadow on forehead. No text or logos.",CowboyHatMaleIcon,male,Hats

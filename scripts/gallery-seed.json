@@ -1,0 +1,322 @@
+[
+  {
+    "id": "men_minimal_white_tee",
+    "gender": "men",
+    "title": "Minimal White Tee",
+    "category": "Everyday",
+    "tier": "free",
+    "prompt": "Ultra-realistic head-and-shoulders portrait of a slim South Asian man in his late 20s wearing a clean white crew-neck T-shirt with soft cotton texture and no logos. He has neat short black hair, light natural stubble, and calm expression. Soft neutral blurred indoor background with gentle daylight and subtle depth of field, no text or logos. Camera framed to show full head and shoulders with a little space above the head, no cropping of hair, chin, or face, subject centered."
+  },
+  {
+    "id": "men_chino_buttondown",
+    "gender": "men",
+    "title": "Smart Chino Button-Down",
+    "category": "Smart Casual",
+    "tier": "free",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a medium-height Caucasian man in his early 30s wearing a light blue button-down shirt with sleeves neatly rolled to the forearms, paired with slim tan chinos and a simple brown leather belt. Short side-parted brown hair, light stubble. Minimal accessories: slim brown leather strap watch. Soft blurred office-lounge background with natural daylight, no text or logos. Camera framed to show from head to mid-thigh, full head visible with a little space above."
+  },
+  {
+    "id": "men_cafe_knit_layer",
+    "gender": "men",
+    "title": "Cafe Knit Layers",
+    "category": "Everyday",
+    "tier": "pro",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a stylish Mediterranean man in his late 20s with wavy dark hair and trimmed beard, standing casually. He is wearing a fine-gauge beige knit sweater over a white crew-neck T-shirt, paired with slim dark jeans. Minimal accessories: slim steel watch and a subtle thin chain just visible at the neckline. Soft blurred cafe background with warm daylight from the side, wooden tones, and gentle bokeh, no readable text or logos. Camera framed to show full head and torso with space above the head, subject centered."
+  },
+  {
+    "id": "men_airport_travel_set",
+    "gender": "men",
+    "title": "Airport Travel Set",
+    "category": "Travel",
+    "tier": "pro",
+    "prompt": "Ultra-realistic full-body portrait of a tall East Asian man in his late 20s standing casually as if in an airport. He is wearing a soft charcoal hoodie layered under a lightweight navy bomber jacket, tapered black joggers, and clean white sneakers. Minimal accessories: slim backpack straps visible and a smartwatch. Soft blurred airport terminal background with warm lighting and structural lines, no readable text or logos. Full body from head to shoes visible with a little empty space around, subject centered."
+  },
+  {
+    "id": "men_startup_hoodie_jeans",
+    "gender": "men",
+    "title": "Startup Hoodie Casual",
+    "category": "Creative Workwear",
+    "tier": "free",
+    "prompt": "Hyper-realistic mid-shot of a young South Asian man in his mid-20s, medium build, styled like a startup founder. He is wearing a mid-grey hoodie over a plain white tee and slim dark blue jeans. Short textured black hair, light stubble, friendly expression. Background is a soft blurred tech office with desks and screens hinted, neutral colors, no logos or text. Camera framed to clearly show head and upper torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "men_monochrome_black_street",
+    "gender": "men",
+    "title": "Monochrome Black Street",
+    "category": "Streetwear",
+    "tier": "pro",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a lean Black man in his late 20s with short tight curls and a neatly groomed beard, wearing an all-black streetwear look. He has on a black oversized sweatshirt, straight black cargo pants, and hints of chunky black sneakers at the lower edge of the frame. Minimal accessories: slim black watch and a subtle chain. Soft blurred city wall or alley background with urban texture, no logos or text. Camera framed to show full head and torso, no cropping of hair or chin."
+  },
+  {
+    "id": "men_soft_cardigan_office",
+    "gender": "men",
+    "title": "Soft Cardigan Office",
+    "category": "Smart Casual",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a fair-skinned European man in his early 30s, average build, with short slightly wavy dark blond hair and light stubble. He is wearing a light grey knit cardigan over a white crew-neck T-shirt, paired with slim navy trousers. Minimal accessories: silver wristwatch. Soft blurred modern office background with neutral tones and daylight, no visible logos or text. Camera framed to clearly show head and upper torso with space above the head, subject centered."
+  },
+  {
+    "id": "men_resort_linen_set",
+    "gender": "men",
+    "title": "Resort Linen Set",
+    "category": "Travel",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a relaxed Latin American man in his late 20s with sun-kissed skin, medium build, and slightly wavy medium-length dark hair swept back. He is wearing an off-white linen shirt with the top buttons casually open, paired with light beige linen trousers and simple sand-colored sandals. Minimal accessories: thin bracelet. Soft bright blurred beach-resort or poolside background with palm shapes and blue sky, no logos or text. Full body from head to feet visible with comfortable space around, subject centered."
+  },
+  {
+    "id": "men_weekend_polo",
+    "gender": "men",
+    "title": "Weekend Polo Casual",
+    "category": "Everyday",
+    "tier": "free",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a medium-build Indian man in his late 20s, short neatly combed black hair, clean-shaven. He is wearing a muted sage green polo shirt with a neat collar and slim light blue jeans. Minimal accessories: slim watch. Soft blurred park or outdoor background with greenery and natural daylight, no text or logos. Camera framed to show head and torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "men_denim_workwear_layer",
+    "gender": "men",
+    "title": "Rugged Denim Workwear",
+    "category": "Streetwear",
+    "tier": "pro",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a rugged Caucasian man in his early 30s with medium-length tousled brown hair and light beard. He is wearing a deep blue denim jacket over a charcoal T-shirt, with subtle seam and button details, and dark straight-fit jeans. Minimal accessories: leather strap watch. Soft blurred industrial or warehouse-style background with gentle bokeh, no readable text or logos. Camera framed to show full head and upper torso, no cropping of hair or chin."
+  },
+  {
+    "id": "men_gym_training_set",
+    "gender": "men",
+    "title": "Gym Training Set",
+    "category": "Athleisure",
+    "tier": "free",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a fit Middle Eastern man in his late 20s with short dark hair and trimmed beard, wearing a gym-ready outfit. He is in a fitted charcoal moisture-wicking T-shirt and black athletic shorts, with a hint of training shoes visible at the bottom edge. Minimal accessories: fitness tracker on one wrist. Soft blurred indoor gym background with equipment shapes, neutral tones, no logos or text. Camera framed to show head and torso clearly with space above the head, subject centered."
+  },
+  {
+    "id": "men_runner_windbreaker",
+    "gender": "men",
+    "title": "Runner Windbreaker",
+    "category": "Athleisure",
+    "tier": "pro",
+    "prompt": "Ultra-realistic full-body portrait of a tall, lean European man in his late 20s with short blond hair, clean-shaven, in a running outfit. He is wearing a lightweight deep blue running windbreaker with subtle reflective trim, black running tights, and running shoes. Minimal accessories: slim sports watch. Soft blurred outdoor path or track background at early morning or evening, no text or logos. Full body from head to shoes visible, a little empty space around, subject centered."
+  },
+  {
+    "id": "men_evening_tuxedo_black",
+    "gender": "men",
+    "title": "Classic Black Tuxedo",
+    "category": "Evening",
+    "tier": "elite",
+    "prompt": "Hyper-realistic 3/4 mid-body portrait of a well-groomed East Asian man in his early 30s with neatly styled black hair and clean-shaven face, dressed in a classic black tuxedo with satin lapels, crisp white dress shirt, and simple black bow tie. Minimal accessories: elegant metal wristwatch. Soft blurred hotel ballroom or event backdrop with warm lights and gentle bokeh, no text or branding. Camera framed to show full head and upper torso with space above the head, subject centered."
+  },
+  {
+    "id": "men_ceremony_bandhgala",
+    "gender": "men",
+    "title": "Ceremony Bandhgala",
+    "category": "Ethnic & Fusion",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a tall Indian man in his early 30s with medium build, short neatly styled black hair and trimmed beard, in a refined bandhgala suit. He is wearing a deep charcoal or navy bandhgala jacket with minimal buttons and subtle texture, straight matching trousers, and polished dress shoes. Minimal accessories: slim bracelet or ring. Soft warm festive or formal indoor background with blurred lights, no logos or text. Full body from head to shoes fully visible with a bit of extra space around, subject centered."
+  },
+  {
+    "id": "men_sangeet_kurta_jacket",
+    "gender": "men",
+    "title": "Sangeet Kurta Jacket",
+    "category": "Ethnic & Fusion",
+    "tier": "pro",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a cheerful South Asian man in his late 20s, medium build, short textured black hair, light stubble, in a festive Indo-western look. He is wearing a pastel knee-length kurta with a printed or textured sleeveless jacket layered over it, and slim neutral trousers just visible. Minimal accessories: thin bracelet. Soft warm festive background with subtle fairy light bokeh, no logos or text. Camera framed to show head and upper legs, full head visible with space above, subject centered."
+  },
+  {
+    "id": "men_fusion_blazer_kurta",
+    "gender": "men",
+    "title": "Fusion Blazer Kurta",
+    "category": "Ethnic & Fusion",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a modern South Asian man in his early 30s with short brushed-back black hair and neatly trimmed beard, styled in a contemporary fusion outfit. He is wearing a long kurta-style shirt in a neutral tone with a tailored blazer over it, slim dark trousers, and dress shoes. Minimal accessories: slim bracelet or watch. Soft blurred upscale indoor background with warm lighting, no text or logos. Full body from head to shoes clearly visible with a little extra space, subject centered."
+  },
+  {
+    "id": "men_festive_white_gold_kurta",
+    "gender": "men",
+    "title": "White Gold Festive Kurta",
+    "category": "Ethnic & Fusion",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a fair-skinned Indian man in his late 20s with short neatly combed hair and clean-shaven face, in a festive kurta. He is wearing an off-white kurta with subtle gold detailing, paired with cream churidar or straight pants hinted at the lower edge. Minimal accessories: thin bracelet. Soft warm festive background with blurred lights and decor, no text or logos. Camera framed to show full head and torso with space above the head, subject centered."
+  },
+  {
+    "id": "men_kfashion_layered_pastel",
+    "gender": "men",
+    "title": "K-Fashion Layered Pastels",
+    "category": "Streetwear",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a slim East Asian man in his mid-20s with soft straight black hair styled in a light fringe, clean-shaven. He is wearing a pastel oversized sweatshirt layered over a longer white tee, straight cropped black trousers, and clean sneakers. Minimal accessories: subtle earrings or simple bracelet, no facial hair. Soft pastel city street background with gentle blur, no text or logos. Full body from head to shoes visible with breathing space around, subject centered."
+  },
+  {
+    "id": "men_techwear_cargo_set",
+    "gender": "men",
+    "title": "Techwear Cargo Set",
+    "category": "Futuristic",
+    "tier": "elite",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a futuristic-looking mixed-ethnicity man in his late 20s with undercut dark hair and trimmed beard, styled in modern techwear. He is wearing a matte black utility jacket with subtle paneling, charcoal cargo pants, and technical style footwear hinted at the lower edge. A few fine reflective piping details, no logos. Minimal accessories: slim wristwatch. Soft blurred futuristic city background with abstract lights and structures, no readable text. Camera framed to show head and torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "men_creative_overshirt",
+    "gender": "men",
+    "title": "Creative Studio Overshirt",
+    "category": "Creative Workwear",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a stylish Latin American man in his early 30s with medium-length wavy dark hair and short beard, styled as a creative professional. He is wearing a muted olive or clay-colored overshirt over a simple black T-shirt, paired with tapered dark trousers. Minimal accessories: thin bracelet and slim watch. Soft blurred studio or co-working background with shelves and decor implied, no logos or text. Camera framed to show full head and upper torso, no cropping of hair or chin, subject centered."
+  },
+  {
+    "id": "women_soft_cotton_kurti",
+    "gender": "women",
+    "title": "Soft Cotton Kurti",
+    "category": "Ethnic & Fusion",
+    "tier": "free",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a young Indian woman in her mid-20s with warm medium skin tone, straight shoulder-length black hair and gentle smile. She is wearing a simple soft cotton kurti in a pastel tone with subtle pattern, paired with slim neutral pants just visible at the lower edge. Minimal accessories: small stud earrings and a slim bracelet. Soft blurred indoor background with warm daylight, no logos or text. Camera framed to show full head and torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "women_airport_coord",
+    "gender": "women",
+    "title": "Airport Co-Ord Set",
+    "category": "Travel",
+    "tier": "pro",
+    "prompt": "Ultra-realistic full-body portrait of a slim South Asian woman in her late 20s with straight mid-length black hair, relaxed expression, in an airport travel outfit. She is wearing a matching soft beige co-ord set with a relaxed sweatshirt and joggers, clean white sneakers, and a crossbody bag strap suggested. Minimal accessories: small earrings. Soft blurred airport terminal background with warm lighting and structural lines, no readable text or logos. Full body from head to shoes visible with some space around, subject centered."
+  },
+  {
+    "id": "women_brunch_wrap_dress",
+    "gender": "women",
+    "title": "Brunch Wrap Dress",
+    "category": "Smart Casual",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a Caucasian woman in her late 20s with shoulder-length wavy light brown hair, soft smile, styled in a wrap dress. The dress is knee-length, in a pastel floral or solid tone with a defined waist and V-neck, sleeves either short or three-quarter. Minimal accessories: small earrings and a delicate necklace. Soft blurred cafe or patio background with natural daylight, no logos or text. Camera framed to show full head and upper legs with space above the head, subject centered."
+  },
+  {
+    "id": "women_monochrome_street",
+    "gender": "women",
+    "title": "Monochrome Street Set",
+    "category": "Streetwear",
+    "tier": "free",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a lean East Asian woman in her mid-20s with straight chin-length black hair and neutral expression, in a monochrome streetwear look. She is wearing a black oversized sweatshirt and straight black pants with hints of sneakers at the lower edge. Minimal accessories: subtle small earrings. Soft blurred urban wall or city street background, no text or logos. Camera framed to clearly show head and torso with extra space above the head, subject centered."
+  },
+  {
+    "id": "women_pastel_lounge_set",
+    "gender": "women",
+    "title": "Pastel Lounge Set",
+    "category": "Everyday",
+    "tier": "free",
+    "prompt": "Photorealistic mid-shot of a South Asian woman in her late 20s with soft shoulder-length black hair and relaxed expression, wearing a comfortable pastel lounge set. She is in a soft pastel sweatshirt and matching jogger set with visible soft fabric texture. Minimal accessories: tiny stud earrings. Soft blurred home interior background with warm daylight, no logos or text. Camera framed to show head and upper torso clearly with a little space above the head, subject centered."
+  },
+  {
+    "id": "women_yoga_athleisure",
+    "gender": "women",
+    "title": "Yoga Athleisure Set",
+    "category": "Athleisure",
+    "tier": "pro",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a fit European woman in her late 20s with light skin tone, long hair tied back in a low ponytail, calm expression, in a yoga athleisure look. She is wearing a coordinated sports bra and high-waisted leggings in a muted sage or dusty rose tone. Minimal accessories: none or very small earrings. Soft blurred studio or home yoga background with a mat hinted, no text or logos. Camera framed to show full head and torso with space above the head, subject centered."
+  },
+  {
+    "id": "women_runner_jacket",
+    "gender": "women",
+    "title": "Runner Zip Jacket",
+    "category": "Athleisure",
+    "tier": "pro",
+    "prompt": "Ultra-realistic full-body portrait of a tall African woman in her mid-20s with deep skin tone, natural curly hair tied back, lively expression, in a running outfit. She is wearing a lightweight zip-up running jacket in a cool tone, fitted running tights, and running shoes. Minimal accessories: slim sports watch. Soft blurred outdoor path or park background with natural daylight, no logos or text. Full body from head to shoes visible with breathing space around, subject centered."
+  },
+  {
+    "id": "women_boardroom_pantsuit",
+    "gender": "women",
+    "title": "Boardroom Pant Suit",
+    "category": "Formal",
+    "tier": "elite",
+    "prompt": "Hyper-realistic 3/4 mid-body portrait of a confident Indian woman in her early 30s with straight shoulder-length black hair, poised expression, in a tailored pant suit. She is wearing a fitted dark navy or charcoal blazer with matching tailored trousers and a light blouse underneath. Minimal accessories: subtle earrings and a thin necklace. Soft blurred corporate boardroom background with neutral tones, no text or logos. Camera framed to show full head and upper torso with space above the head, subject centered."
+  },
+  {
+    "id": "women_pencil_skirt_office",
+    "gender": "women",
+    "title": "Pencil Skirt Office",
+    "category": "Formal",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a fair-skinned East Asian woman in her late 20s with medium-length straight dark hair, neutral professional expression, in a classic office look. She is wearing a fitted blouse tucked into a knee-length pencil skirt in a neutral tone, with a simple slim belt. Minimal accessories: stud earrings and a delicate bracelet. Soft blurred office corridor or desk background, no logos or text. Camera framed to show head and upper legs with space above the head, subject centered."
+  },
+  {
+    "id": "women_black_cocktail_dress",
+    "gender": "women",
+    "title": "Black Cocktail Dress",
+    "category": "Evening",
+    "tier": "elite",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a Mediterranean woman in her late 20s with wavy dark brown hair styled softly around the face, wearing a simple elegant black cocktail dress. The dress has a clean neckline and a smooth, knee-length silhouette. Minimal accessories: small earrings and a thin bracelet. Soft blurred evening event or lounge background with warm lights and gentle bokeh, no logos or text. Camera framed to show full head and torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "women_red_evening_gown",
+    "gender": "women",
+    "title": "Red Evening Gown",
+    "category": "Evening",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a tall Caucasian woman in her early 30s with fair skin and long wavy hair, styled in soft waves, wearing a flowing red evening gown with soft drape and subtle shine. Minimal accessories: earrings and a thin bracelet. Soft blurred hotel ballroom or formal event background with warm lighting and bokeh, no text or logos. Full body from head to shoes visible with comfortable space around, subject centered."
+  },
+  {
+    "id": "women_classic_saree",
+    "gender": "women",
+    "title": "Classic Saree Drape",
+    "category": "Ethnic & Fusion",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of an elegant Indian woman in her late 20s with long straight black hair styled neatly, warm expression, wearing a classic saree draped in a traditional style. The saree is in a rich color like deep teal, wine, or maroon with delicate border, paired with a matching blouse. Minimal accessories: earrings and bangles. Soft warm festive indoor background with blurred lights and decor, no logos or text. Full body from head to shoes visible with some empty space, subject centered."
+  },
+  {
+    "id": "women_contemporary_saree_belt",
+    "gender": "women",
+    "title": "Contemporary Belted Saree",
+    "category": "Ethnic & Fusion",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a modern Indian woman in her late 20s with shoulder-length softly wavy hair, confident expression, wearing a contemporary saree draped with a slim belt at the waist. The saree is in a muted pastel or neutral tone with modern minimal border. Minimal accessories: earrings and a simple bracelet. Soft blurred festive or creative event background with warm lights, no logos or text. Camera framed to show full head and upper legs, subject centered with space above the head."
+  },
+  {
+    "id": "women_fusion_dress_jacket",
+    "gender": "women",
+    "title": "Fusion Dress Jacket",
+    "category": "Creative Workwear",
+    "tier": "pro",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a mixed-ethnicity woman in her early 30s with curly shoulder-length hair and artistic vibe, styled in a creative fusion look. She is wearing a simple knee-length neutral dress with a structured cropped jacket in a contrasting color. Minimal accessories: small earrings and a slim bracelet. Soft blurred studio or co-working background with neutral tones, no logos or text. Camera framed to show head and torso clearly with space above the head, subject centered."
+  },
+  {
+    "id": "women_denim_dungaree",
+    "gender": "women",
+    "title": "Denim Dungaree Casual",
+    "category": "Everyday",
+    "tier": "free",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a petite South Asian woman in her mid-20s with shoulder-length straight hair and playful expression, dressed in casual denim dungarees over a plain white T-shirt. Minimal accessories: small earrings. Soft blurred outdoor or neutral wall background with natural daylight, no logos or text. Camera framed to show head and upper legs with extra space above the head, subject centered."
+  },
+  {
+    "id": "women_kfashion_hoodie_skirt",
+    "gender": "women",
+    "title": "K-Fashion Hoodie Skirt",
+    "category": "Streetwear",
+    "tier": "elite",
+    "prompt": "Ultra-realistic full-body portrait of a slim Korean woman in her early 20s with long straight dark hair and youthful expression, styled in Korean street fashion. She is wearing an oversized pastel hoodie paired with a pleated mini skirt and clean sneakers. Minimal accessories: small earrings. Soft pastel city street background with blurred signs and buildings, no readable text or logos. Full body from head to shoes visible with breathing space, subject centered."
+  },
+  {
+    "id": "women_campus_casual",
+    "gender": "women",
+    "title": "Campus Casual Layers",
+    "category": "Everyday",
+    "tier": "free",
+    "prompt": "Photorealistic 3/4 mid-body portrait of a university-age woman in her early 20s with medium brown skin tone, curly shoulder-length hair and relaxed smile, in a campus-inspired layered look. She is wearing a basic tee under an open checked shirt with slim jeans. Minimal accessories: small stud earrings. Soft blurred campus or park background with natural daylight, no logos or text. Camera framed to show full head and upper torso with a little space above the head, subject centered."
+  },
+  {
+    "id": "women_beach_shorts_shirt",
+    "gender": "women",
+    "title": "Beach Shirt and Shorts",
+    "category": "Travel",
+    "tier": "pro",
+    "prompt": "Ultra-realistic full-body portrait of a relaxed European woman in her late 20s with light wavy hair, sunlit skin, and happy expression, in a beach vacation outfit. She is wearing a loose white or pastel button-down shirt over a neutral tank top, paired with tailored shorts and simple sandals. Minimal accessories: small earrings and a thin bracelet. Soft blurred beach or shoreline background with sky and water, no logos or text. Full body from head to shoes visible with open space around, subject centered."
+  },
+  {
+    "id": "women_winter_coat",
+    "gender": "women",
+    "title": "City Winter Coat",
+    "category": "Everyday",
+    "tier": "elite",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a fair-skinned woman in her early 30s with straight shoulder-length hair and calm expression, styled for a cool-weather city look. She is wearing a long wool coat in camel or charcoal over a simple sweater, with a hint of scarf and dark trousers. Minimal accessories: small earrings. Soft blurred city street background with cooler tones, no logos or text. Camera framed to show full head and torso with space above the head, subject centered."
+  },
+  {
+    "id": "women_future_neon_suit",
+    "gender": "women",
+    "title": "Future Neon Suit",
+    "category": "Futuristic",
+    "tier": "elite",
+    "prompt": "Ultra-realistic 3/4 mid-body portrait of a futuristic-looking woman in her late 20s with sharp bob haircut and confident expression, medium skin tone, in a modern futuristic suit. She is wearing a sleek tailored suit in a dark base color with thin neon accent lines on seams and edges, over a simple top. Minimal accessories: small earrings. Soft blurred futuristic city or abstract neon background with glows and gradients, no readable signs or logos. Camera framed to show full head and upper torso with extra space above the head, subject centered."
+  }
+]

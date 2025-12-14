@@ -1,0 +1,29 @@
+// storage.rules
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    match /comments/{commentId}/{fileName} {
+      // only the comment owner can upload under that comment
+      allow write: if isSignedIn()
+        && get(/databases/(default)/documents/comments/{commentId}).data.userId == request.auth.uid;
+      // read allowed; tighten to status == "approved" if you want
+      allow read: if true;
+    }
+
+    // Allow generated share images to be uploaded for social sharing while keeping size/type in check.
+    match /shares/{shareFile} {
+      allow read: if true;
+      allow write: if request.resource != null
+        && request.resource.size < 10 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

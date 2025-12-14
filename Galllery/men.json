@@ -1,0 +1,92 @@
+[
+  {
+    "id": "men_minimal_monochrome_street",
+    "gender": "men",
+    "title": "Minimal Monochrome Street",
+    "category": "Everyday",
+    "tier": "free",
+    "thumbnailUrl": "gallery/men/Firefly (1).jpg",
+    "prompt": "Ultra-realistic full-body portrait of the same man from the input selfie, keeping the same face and identity, transformed into a minimal monochrome men’s street style look. Short neat haircut with slightly longer textured top and clean low fade on the sides, natural matte finish, no excessive shine. Wearing a plain oversized black sweatshirt with no graphics, straight relaxed charcoal trousers, and sleek minimal white sneakers. Standing in front of a clean light-grey concrete wall with soft shadows, lots of negative space around the body, modern Instagram aesthetic. Shot on a 35mm lens, eye-level angle, soft natural daylight, gentle falloff, smooth skin but realistic pores, detailed fabric textures, subtle shadow under the jawline, no text, no logos, no brand names, no extra people, high resolution, clean commercial fashion look."
+  },
+  {
+    "id": "men_tech_startup_founder",
+    "gender": "men",
+    "title": "Tech Startup Founder Casual",
+    "category": "Smart Casual",
+    "tier": "free",
+    "thumbnailUrl": "gallery/men/Firefly (3).jpg",
+    "prompt": "Hyper-realistic mid-shot image of the same man from the input selfie, preserving the same face and expression, styled as a modern tech startup founder in smart casual men’s fashion. Hair trimmed short with a slightly messy textured top, natural side-part, clean shave or very light stubble. Wearing a fitted dark grey crew-neck T-shirt, a lightweight olive bomber jacket, slim black chinos, and minimal white sneakers (only visible if frame allows). Background is a softly blurred open-plan tech office with glass partitions, soft bokeh lights from monitors, but no readable text or logos. Framed from mid-torso upwards, 50mm lens look, soft neutral studio-style lighting, balanced highlights and shadows, crisp details on jacket fabric and hair strands, subtle depth of field, no text, no logos, no watermarks, cinematic but professional LinkedIn-style vibe."
+  },
+  {
+    "id": "men_italian_tailored_suit",
+    "gender": "men",
+    "title": "Italian Tailored Formal Suit",
+    "category": "Formal",
+    "tier": "pro",
+    "thumbnailUrl": "gallery/men/Firefly_Gemini Flash_Photorealistic mid-shot of the same man from the input selfie, face preserved, in a m 479408.png",
+    "prompt": "Ultra-detailed portrait of the same man from the input selfie, face and identity unchanged, dressed in an Italian tailored formal men’s suit. Slim-fit charcoal grey blazer with peak lapels, matching trousers, crisp white dress shirt, narrow black tie, and polished black oxford shoes (shoes visible if frame allows). Hair styled in a clean side-part with light volume, neatly groomed, optional light stubble for a sophisticated look. Background is a smooth gradient from dark charcoal to soft grey, with a subtle vignette that draws attention to the face. Studio lighting with a key light from the left and soft fill from the right, creating gentle shadows on one side of the face, highly detailed fabric texture, refined reflections in the eyes, high-end fashion editorial quality, no text, no logos, no extra people."
+  },
+  {
+    "id": "men_classic_black_tuxedo",
+    "gender": "men",
+    "title": "Classic Black Tuxedo",
+    "category": "Formal",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/men/Firefly_Gemini Flash_Ultra-realistic portrait of the same man from the input selfie, identity unchanged, s 479408.png",
+    "prompt": "Photorealistic three-quarter portrait of the same man from the input selfie, identity preserved, wearing a classic black tuxedo men’s dress style. Single-breasted tuxedo jacket with satin lapels, white dress shirt with a structured collar, black bow tie, neatly folded white pocket square, and matching black trousers. Hair kept short and tidy, with a slight side sweep, clean shave or very close trimmed beard for a red-carpet look. Background is a soft dark gradient with a subtle warm spotlight halo behind the head to mimic a red-carpet event, but no text or logos. High-end studio lighting with smooth highlights on the satin lapels, detailed folds and seams, sharp but natural skin texture, high contrast yet soft tones, perfect for event or profile pictures, no text, no brand names, no extra people."
+  },
+  {
+    "id": "men_classic_kurta_pajama",
+    "gender": "men",
+    "title": "Classic Indian Kurta Pajama",
+    "category": "Ethnic & Fusion",
+    "tier": "free",
+    "thumbnailUrl": "gallery/men/Firefly (4).jpg",
+    "prompt": "Hyper-realistic full-body image of the same man from the input selfie, same face and identity, wearing a classic Indian kurta pajama men’s ethnic dress style. Light pastel-colored knee-length kurta (mint, peach or off-white) with subtle self-pattern texture, straight cut, simple collar, paired with crisp white churidar pajama and traditional brown mojari shoes. Hair short and neatly combed, light stubble or clean shave, relaxed but confident posture. Background is a warm cream indoor setting with very soft bokeh fairy lights in the distance, hint of a festive atmosphere but no sharp decorations or text. Gentle warm lighting, soft shadows under the chin and behind the figure, detailed embroidery and fabric folds, culturally respectful and elegant, no logos, no extra people."
+  },
+  {
+    "id": "men_royal_wedding_sherwani",
+    "gender": "men",
+    "title": "Royal Wedding Sherwani",
+    "category": "Ethnic & Fusion",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/men/Firefly_Gemini Flash_Ultra-detailed full-body portrait of the same man from the input selfie, identity unc 51607.png",
+    "prompt": "Ultra-detailed full-body portrait of the same man from the input selfie, identity unchanged, styled in a royal Indian wedding sherwani men’s dress style. Long, richly embroidered sherwani in muted gold or cream with intricate patterns, paired with contrasting churidar pants and traditional embellished mojari shoes. A coordinating stole or dupatta draped over one shoulder, with detailed border work. Hair styled neatly with a soft side-part or gently pushed back, well-groomed beard or clean shave for a regal look. Background is a luxurious but softly blurred palace-inspired interior in warm tones, with grand arch shapes suggested but not sharply visible. Golden-hour style warm lighting emphasizing embroidery and metallic threads, crisp details without looking over-processed, no text, no logos, no brand marks, no extra people."
+  },
+  {
+    "id": "men_leather_biker_street",
+    "gender": "men",
+    "title": "Leather Biker Street Style",
+    "category": "Street / Biker",
+    "tier": "pro",
+    "thumbnailUrl": "gallery/men/Firefly_Cinematic, photorealistic three-quarter shot of the same man from the input selfie, k 789166.jpg",
+    "prompt": "Cinematic, photorealistic three-quarter shot of the same man from the input selfie, keeping the same face, transformed into a leather biker men’s dress style. Short textured hairstyle with subtle messy volume on top and a clean fade on the sides, light stubble for a rugged look. Wearing a fitted black leather biker jacket with visible zippers and stitching, plain white T-shirt underneath with no graphics, dark slim-fit jeans, and sturdy black boots (boots visible if frame allows). Standing slightly angled in front of a moody urban background with an out-of-focus classic motorcycle parked behind, night-time or late-evening ambience with soft warm streetlights, slight wet reflections on the ground. Dramatic yet soft lighting from one side, controlled contrast, detailed leather texture and denim, no text, no logos, no number plates, no extra people."
+  },
+  {
+    "id": "men_classic_bullet_rider",
+    "gender": "men",
+    "title": "Classic Bullet Rider Look",
+    "category": "Street / Biker",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/men/Firefly (6).jpg",
+    "prompt": "Hyper-realistic full-body image of the same man from the input selfie, same facial identity, styled as a classic retro motorcycle rider men’s dress style inspired by Indian Bullet riders. Medium-length slightly wavy hair combed back naturally, subtle beard or stubble for a mature look. Wearing an olive or tan riding-style casual jacket, a muted checkered shirt or solid dark T-shirt underneath, dark blue straight-cut jeans, and brown ankle boots. A classic retro-looking motorcycle is parked next to him or slightly behind, blurred enough to avoid any branding. Outdoor roadside or highway background with soft warm sunset light, faint dust in the air for a road-trip feel, detailed fabric and metal reflections, cinematic yet grounded, no text, no logos, no license plates, no extra people."
+  },
+  {
+    "id": "men_athleisure_gym_pro",
+    "gender": "men",
+    "title": "Athleisure Gym Pro Look",
+    "category": "Athleisure & Sports",
+    "tier": "free",
+    "thumbnailUrl": "gallery/men/Firefly_Gemini Flash_Hyper-realistic full-body image of the same man from the input selfie, same facial id 479408.png",
+    "prompt": "Photorealistic mid-shot of the same man from the input selfie, face preserved, in a modern athleisure gym men’s dress style. Short athletic haircut with a clean fade, very light stubble or clean shave, healthy skin tone. Wearing a fitted moisture-wicking dark athletic T-shirt, tapered black joggers with subtle seam details, and performance running shoes (visible if framing allows). Optional smartwatch on one wrist. Background is a softly blurred indoor gym with hints of equipment shapes and lights, but no readable text or brands. Bright but diffused lighting, neutral white balance, crisp definition on muscles and fabric, no excessive sweat, clean commercial fitness catalogue look, no logos, no text, no extra people."
+  },
+  {
+    "id": "men_kdrama_office_hero",
+    "gender": "men",
+    "title": "K-Drama Office Hero",
+    "category": "Fantasy / Editorial",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/men/Firefly_Gemini Flash_Ultra-realistic full-body portrait of the same man from the input selfie, keeping the 51607.png",
+    "prompt": "Ultra-realistic portrait of the same man from the input selfie, identity unchanged, styled as a K-drama office lead character in men’s formal fashion. Soft layered hairstyle with medium length on top, slightly longer front fringe sweeping to one side, glossy but controlled finish. Wearing a slim-fit light grey or navy suit, white dress shirt, and a slim tie in a muted color, subtle pocket square. Background is a bright modern office interior with large windows and soft daylight, blurred enough to create a dreamy, cinematic K-drama atmosphere. Framed from mid-torso upwards, gentle depth of field, soft light that wraps around the face, smooth but realistic skin, catchlights in the eyes, romantic drama mood, no text, no logos, no extra people, perfect for poster-style key visual."
+  }
+]

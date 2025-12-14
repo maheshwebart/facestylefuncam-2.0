@@ -1,0 +1,92 @@
+[
+  {
+    "id": "women_minimal_daily_chic",
+    "gender": "women",
+    "title": "Minimal Daily Chic",
+    "category": "Everyday",
+    "tier": "free",
+    "thumbnailUrl": "gallery/women/Firefly_Clean studio fashion shot of a woman wearing a minimalist satin slip dress, midi leng 15251.jpg",
+    "prompt": "Ultra-realistic mid-shot portrait of the same woman from the input selfie, keeping the same face and identity, transformed into a minimal daily chic women’s fashion look. Smooth shoulder-length hair with a soft natural wave, middle part, healthy matte shine, no excessive frizz. Wearing a plain fitted beige or off-white top, light high-waisted mom jeans, and delicate small hoop earrings. Background is a clean light neutral wall with soft shadows, lots of negative space, modern Instagram aesthetic. Shot at eye level with soft natural daylight, gentle depth of field, realistic skin texture with subtle pores and fine hair, crisp fabric details, no text, no logos, no brand names, no extra people, high-resolution beauty and fashion catalogue style."
+  },
+  {
+    "id": "women_soft_office_smart_casual",
+    "gender": "women",
+    "title": "Soft Office Smart Casual",
+    "category": "Smart Casual",
+    "tier": "free",
+    "thumbnailUrl": "gallery/women/Firefly_Flux_Photorealistic full-length image of a woman in a modern Indo-Western lehenga set – st 15251.jpg",
+    "prompt": "Hyper-realistic three-quarter portrait of the same woman from the input selfie, identity preserved, styled in a soft office smart casual women’s fashion look. Hair is medium-length, softly layered, slightly curled at the ends, parted to one side with a natural, polished finish. Wearing a pastel blouse with a subtle V-neck and long sleeves, tucked into high-waisted tailored trousers in a neutral color, with a slim belt. Background is a softly blurred modern office environment with glass panels and warm neutral tones, no readable text or logos. Lighting is soft and even, like window light, with gentle highlights on the hair and face, smooth but realistic skin, crisp details on the blouse fabric and seams, no text, no logos, no extra people, perfect for LinkedIn or professional profiles."
+  },
+  {
+    "id": "women_boardroom_power_blazer",
+    "gender": "women",
+    "title": "Boardroom Power Blazer",
+    "category": "Smart Casual",
+    "tier": "pro",
+    "thumbnailUrl": "gallery/women/Firefly_Gemini Flash_Ultra-realistic full-length shot of a woman wearing a high-slit mermaid gown, figure- 15251 (1).png",
+    "prompt": "Ultra-detailed portrait of the same woman from the input selfie, same facial identity, styled in a boardroom power blazer women’s fashion look. Sleek straight hair, shoulder-length or slightly longer, with a sharp middle or side part, smooth and glossy but natural. Wearing a tailored dark blazer over a simple solid-colored top, with structured shoulders and clean lines, paired with high-waisted tailored trousers or pencil skirt (visible if framing allows). Background is a subtle dark-to-neutral gradient that feels like a corporate portrait backdrop, with a slight vignette drawing attention to her face. Studio-style lighting with a soft key light from one side and gentle fill from the other, creating elegant shadows, highly detailed fabric texture, sharp eyes with clear catchlights, no text, no logos, no extra people, high-end corporate headshot quality."
+  },
+  {
+    "id": "women_saree_elegance_classic",
+    "gender": "women",
+    "title": "Classic Saree Elegance",
+    "category": "Ethnic & Fusion",
+    "tier": "free",
+    "thumbnailUrl": "gallery/women/Firefly_Imagen_High-detail fashion image of a woman wearing a Chut Thai elegance dress, fitted silk  15251.png",
+    "prompt": "Hyper-realistic three-quarter portrait of the same woman from the input selfie, identity unchanged, dressed in a classic saree elegance women’s ethnic fashion look. Hair is styled in a low bun or neatly pinned back with a few soft strands framing the face, natural shine, no frizz. Wearing a traditional saree in a rich but muted solid color or gentle pattern, with a matching or contrasting blouse that has short or elbow-length sleeves. Simple jewelry such as small jhumkas and a delicate chain, with a tiny bindi optional. Background is a warm cream or muted festive interior with soft bokeh lights, suggesting celebration but without sharp decorations or text. Lighting is warm and gentle, with soft highlights on the jewelry and fabric folds, realistic skin texture, culturally respectful and elegant, no logos, no extra people."
+  },
+  {
+    "id": "women_sangeet_lehenga_glam",
+    "gender": "women",
+    "title": "Sangeet Lehenga Glam",
+    "category": "Ethnic & Fusion",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/women/Firefly_Photorealistic 3-4 portrait of a confident woman in a structured blazer dress, tailor 15251.jpg",
+    "prompt": "Ultra-realistic full-body image of the same woman from the input selfie, face and identity preserved, styled in a sangeet lehenga glam women’s ethnic party fashion look. Long wavy hair styled with soft curls, parting to one side, flowing over the shoulders, with optional tiny hair accessories like subtle pins or beads. Wearing a heavily embellished lehenga skirt with intricate sequins or embroidery, paired with a matching or contrasting choli blouse and a draped dupatta over one shoulder. Jewelry includes statement earrings and bangles, but tastefully balanced, not overpowering. Background is a softly blurred festive setting with warm fairy lights and subtle stage or decor hints, golden-hour or warm artificial lighting adding sparkle reflections to the outfit, crisp embroidery details, no visible brand names, no text, no extra people, high-end bridal catalog feel."
+  },
+  {
+    "id": "women_evening_gown_red_carpet",
+    "gender": "women",
+    "title": "Evening Gown Red Carpet",
+    "category": "Formal & Party",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/women/Firefly_Photorealistic full-length image of a woman in a modern Indo-Western lehenga set – st 15251 (1).jpg",
+    "prompt": "Photorealistic full-body portrait of the same woman from the input selfie, identity unchanged, wearing an elegant evening gown red carpet women’s fashion look. Hair styled in soft glamorous waves or a sleek low bun, with a polished, refined finish. Wearing a floor-length fitted evening gown in a solid rich color like deep red, emerald, or royal blue, with clean, sculpted lines and subtle draping, maybe a small slit or off-shoulder detail but still classy. Minimal but striking jewelry such as a pair of statement earrings and a delicate bracelet. Background is a soft dark gradient with a warm spotlight halo behind her, hinting at a red carpet or gala event without any logos or text. Studio-style lighting highlights the gown’s fabric, contours of the body, and face, high-fashion editorial quality, no logos, no text, no extra people."
+  },
+  {
+    "id": "women_streetstyle_denim_jacket",
+    "gender": "women",
+    "title": "Streetstyle Denim Jacket",
+    "category": "Street Fashion",
+    "tier": "pro",
+    "thumbnailUrl": "gallery/women/Firefly_Runway_Ultra-realistic full-length shot of a woman wearing a high-slit mermaid gown, figure- 15251.png",
+    "prompt": "Cinematic, ultra-realistic three-quarter shot of the same woman from the input selfie, identity preserved, in a streetstyle denim jacket women’s fashion look. Hair in a slightly messy but stylish ponytail or half-up style, with loose strands around the face for a casual vibe. Wearing a classic light blue denim jacket over a simple white T-shirt, paired with black skinny jeans or relaxed straight jeans (visible if frame allows). Optional small crossbody bag and minimal jewelry. Background is an urban street scene softly blurred, with hints of buildings and lights but no readable signs or logos. Lighting is soft and natural, like late afternoon daylight, with mild contrast and a subtle cinematic tone, realistic textures on denim, skin, and hair, no text, no logos, no extra people."
+  },
+  {
+    "id": "women_kbeauty_soft_pastel_casual",
+    "gender": "women",
+    "title": "K-Beauty Soft Pastel Casual",
+    "category": "Everyday",
+    "tier": "pro",
+    "thumbnailUrl": "gallery/women/Firefly_Stylish street-fashion shot of a young woman wearing a Persian street chic co-ord set 15251.jpg",
+    "prompt": "Ultra-realistic portrait of the same woman from the input selfie, face and identity preserved, styled in a K-beauty soft pastel casual women’s fashion look. Medium-length hair with soft layers and gentle inward curls at the ends, air-bangs or wispy fringe across the forehead, smooth and glossy but natural. Wearing a pastel knit sweater or cardigan in colors like blush pink, lavender, or mint, with a simple inner top, and subtle small earrings. Background is a bright, softly blurred indoor setting with light-colored walls and hints of decor, giving a cozy, Korean-style café feeling without any text or logos. Lighting is soft and bright, with a slight glow that enhances the skin, natural-looking K-beauty makeup emphasis on clear skin and soft lips, realistic skin texture, no logos, no extra people, dreamy but still believable."
+  },
+  {
+    "id": "women_athleisure_yoga_fit",
+    "gender": "women",
+    "title": "Athleisure Yoga Fit",
+    "category": "Athleisure & Sports",
+    "tier": "free",
+    "thumbnailUrl": "gallery/women/Firefly_Ultra-realistic full-length fashion shot of a young woman on a simple runway, wearing 589334.jpg",
+    "prompt": "Photorealistic mid-shot of the same woman from the input selfie, same face and identity, in an athleisure yoga fit women’s fashion look. Hair pulled back into a neat high ponytail or bun, with smooth edges and a clean sporty appearance. Wearing a coordinated activewear set: fitted sports bra or crop top and high-waisted leggings in complementary colors such as dusty rose, sage, or charcoal. Optional smart band or fitness watch. Background is a softly blurred indoor yoga studio or minimal home workout area with wooden or neutral flooring, a yoga mat partially visible. Bright but diffused lighting, neutral white balance, clear definition on muscles and fabric, realistic but flattering skin, no logos, no text, no extra people, clean fitness and wellness vibe."
+  },
+  {
+    "id": "women_kdrama_heroine_office",
+    "gender": "women",
+    "title": "K-Drama Heroine Office Look",
+    "category": "Fantasy / Editorial",
+    "tier": "elite",
+    "thumbnailUrl": "gallery/women/Firefly_Ultra-realistic full-length fashion shot of a young woman on a simple runway, wearing 71674.jpg",
+    "prompt": "Ultra-realistic portrait of the same woman from the input selfie, identity unchanged, styled as a K-drama heroine in an office look women’s fashion style. Soft, slightly wavy hair falling just below the shoulders, parted slightly off-center, with a gentle, romantic bounce. Wearing a light-colored blouse with a bow tie or delicate detailing, combined with a high-waisted skirt or tailored trousers in a neutral tone. Background is a bright office environment with large windows and soft daylight, blurred enough to create a dreamy, cinematic K-drama mood. Framed from mid-torso upwards, gentle depth of field, soft light wrapping around the face, subtle K-drama style glow but still natural skin texture, expressive eyes with clear catchlights, no text, no logos, no extra people, perfect for a poster or drama key visual."
+  }
+]

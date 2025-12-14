@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-adsense-account" content="ca-pub-2271354560581368">
+  <!-- Primary -->
+  <title>FaceStyle.fun | AI Hairstyle Preview App</title>
+  <meta name="description"
+    content="Try new hairstyles instantly with FaceStyle.fun - an AI-powered virtual makeover app that keeps your photos private.">
+
+  <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FaceStyle.fun">
+  <meta property="og:title" content="FaceStyle.fun | AI Hairstyle Preview App">
+  <meta property="og:description"
+    content="Try new hairstyles instantly with FaceStyle.fun - realistic AI previews, private processing, and free credits to start.">
+  <meta property="og:url" content="https://facestyle.fun/">
+  <meta property="og:image" content="https://facestyle.fun/og/og-facestyle-dark.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FaceStyle.fun | AI Hairstyle Preview App">
+  <meta name="twitter:description"
+    content="Try new hairstyles instantly with FaceStyle.fun - realistic AI previews, private processing, and free credits to start.">
+  <meta name="twitter:image" content="https://facestyle.fun/og/og-facestyle-dark.jpg">
+
+  <!-- Nice extras -->
+  <link rel="canonical" href="https://facestyle.fun/">
+  <meta name="theme-color" content="#2b1842"> <!-- dark purple to match site -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6HV3W3RL3P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-6HV3W3RL3P');
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-WJ6BCZBV');</script>
+  <!-- End Google Tag Manager -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=DM+Sans:wght@500;600;700&family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;700&family=Montserrat:wght@600;700;800&family=Bebas+Neue&family=Oswald:wght@500;700&family=Comic+Neue:wght@400;700&family=Shadows+Into+Light&family=Playfair+Display:wght@600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dropzone": "https://aistudiocdn.com/react-dropzone@^14.3.8",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.3.0/"
+  }
+}
+</script>
+  <script type="module">
+    const paypalClientId = (import.meta.env?.VITE_PAYPAL_CLIENT_ID ?? '').trim();
+    if (paypalClientId) {
+      const script = document.createElement('script');
+      const encodedClientId = encodeURIComponent(paypalClientId);
+      script.src = `https://www.paypal.com/sdk/js?client-id=${encodedClientId}&currency=USD`;
+      script.async = true;
+      script.onerror = () => console.warn('PayPal SDK could not be loaded. Check the client ID.');
+      document.head.appendChild(script);
+    } else {
+      console.warn('VITE_PAYPAL_CLIENT_ID is not set. PayPal checkout is disabled.');
+    }
+  </script>
+  <!-- Razorpay Checkout Script -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WJ6BCZBV" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) 1 -->
+</body>
+
+</html>

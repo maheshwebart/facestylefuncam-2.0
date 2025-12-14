@@ -1,0 +1,7 @@
+{
+  "name": "FaceStyle CAM AI ",
+  "description": "An AI-powered web application that transforms your photos into various artistic styles. Upload a picture, choose a style, and let our AI generate a unique new version of your face. Includes a simplified credit system for generating images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

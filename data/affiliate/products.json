@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ghar-soaps",
+    "name": "Ghar Soaps Sandalwood & Saffron Magic Soaps (Pack of 2)",
+    "description": "Handmade, paraben-free chandan & kesar bath bars that keep the glow going after every AI style try-on.",
+    "highlight": "Self-care pick",
+    "url": "https://amzn.to/4o587ct",
+    "tagline": "Glow upkeep",
+    "active": true,
+    "priority": 1,
+    "audience": "Unisex"
+  },
+  {
+    "id": "alan-jones-women",
+    "name": "Alan Jones Women's Zipper Hooded Sweatshirt",
+    "description": "Cozy lined hood, ribbed hems, and a clean silhouette that flatters every casual winter look.",
+    "highlight": "Layer for her",
+    "url": "https://amzn.to/4i5I0Ri",
+    "tagline": "Winter essential",
+    "active": true,
+    "priority": 2,
+    "audience": "Women"
+  },
+  {
+    "id": "alan-jones-men",
+    "name": "Alan Jones Men's Zipper Hooded Sweatshirt",
+    "description": "Durable zip with side pockets so you stay warm while showing off the new hairstyle.",
+    "highlight": "Layer for him",
+    "url": "https://amzn.to/49qrJ7w",
+    "tagline": "Weekender fit",
+    "active": true,
+    "priority": 3,
+    "audience": "Men"
+  },
+  {
+    "id": "zombom-kurta",
+    "name": "Zombom Mandarin Collar Short Kurta",
+    "description": "Breathable cotton blend with a crisp collar - perfect for pairing with traditional-inspired styles.",
+    "highlight": "Festive fit",
+    "url": "https://amzn.to/487i03z",
+    "tagline": "Desi-ready",
+    "active": true,
+    "priority": 4,
+    "audience": "Men"
+  },
+  {
+    "id": "WINTAGE-Nehru-Jacket",
+    "name": "WINTAGE Mens Tweed Wool Nehru Jacket",
+    "description": "Nehru Jacket is truly a versatile garment. Initially reserved for festive occasions in South Asia, the garment is slowly making its way in casual and office wear!",
+    "highlight": "Festive, party, prom, wedding, evening and other occasions as preferred",
+    "url": "https://amzn.to/4a01hBN",
+    "tagline": "Desi-ready",
+    "active": true,
+    "priority": 5,
+    "audience": "Men"
+  }
+]

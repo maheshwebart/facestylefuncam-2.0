@@ -1,0 +1,7 @@
+id,name,img,isPremium,type
+1,Cyber Wave,https://images.unsplash.com/photo-1562572158-3962753923ed?auto=format&fit=crop&w=800&q=80,true,AI Generated
+2,Neon Bob,https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80,false,Library Style
+3,Retro Mullet,https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80,false,Library Style
+4,Plasma Pixie,https://images.unsplash.com/photo-1596431941614-7d3419356ef1?auto=format&fit=crop&w=800&q=80,true,AI Generated
+5,Vortex Braid,https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80,true,AI Generated
+6,Synth Spike,https://images.unsplash.com/photo-1521119989659-a83eee488058?auto=format&fit=crop&w=800&q=80,false,Library Style

@@ -1,0 +1,11 @@
+id,name,prompt,icon,gender,tier,affiliateUrl
+sg1,Aviators,add classic aviator sunglasses to the person's face,AviatorsIcon,unisex,starter,
+sg2,Wayfarers,add stylish wayfarer sunglasses to the person's face,WayfarersIcon,unisex,starter,
+sg3,Round,add retro round-frame sunglasses to the person's face,RoundIcon,unisex,starter,
+sg4,Sporty,"add sporty, wrap-around sunglasses to the person's face",SportyIcon,unisex,starter,
+sg5,Clubmasters,add browline clubmaster-style sunglasses to the person's face,ClubmastersIcon,unisex,starter,
+sg6,Crystal Wing Shields,"Add photorealistic oversized shield sunglasses with crystal-studded winged temples and mirrored gradient lens. Align to face, keep reflections subtle and futuristic.",CrystalWingShieldIcon,unisex,elite,
+sg7,Iridescent Visor,"Add a photorealistic wraparound visor with holographic coating and minimal frame, floating just off the cheeks. Align precisely with brow line.",IridescentVisorIcon,unisex,elite,
+sg8,Pearl Rim Cat-Eye,"Add photorealistic dramatic cat-eye sunglasses with pearl-inlaid rims and smoked charcoal lenses. Align to temples, maintain couture lighting.",PearlRimCatEyeIcon,female,elite,
+sg9,Matte Gold Hex Frames,Add photorealistic geometric hexagonal sunglasses with matte gold frame and champagne gradient lenses. Align carefully to pupils and maintain luxury finish.,MatteGoldHexIcon,unisex,elite,
+sg10,Noir Feather Mask,Add photorealistic avant-garde sunglasses with black chrome frame and soft raven feather sweep along brow. Align securely without covering eyes.,NoirFeatherMaskIcon,unisex,elite,

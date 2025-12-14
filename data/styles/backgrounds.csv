@@ -1,0 +1,11 @@
+id,name,prompt,icon,gender,tier
+bg1,Professional,change the background to a professional office or studio setting,ProfessionalIcon,unisex,starter
+bg2,Beach,"change the background to a beautiful, sunny beach scene",BeachIcon,unisex,starter
+bg3,City Night,change the background to a vibrant city street at night with neon lights,CityNightIcon,unisex,starter
+bg4,Cafe,"change the background to a cozy, warm cafe interior",CafeIcon,unisex,starter
+bg5,Building,change the background to a cozy hitech glass building,Hitech Glass Building,unisex,starter
+bg6,Aurora Sky Suite,"Change the background to a midnight penthouse with floor-to-ceiling glass, aurora borealis skyline, and reflective marble floors. Keep colors rich and cinematic.",AuroraSkySuiteIcon,unisex,elite
+bg7,Luxe Desert Resort,"Change the background to a golden-hour desert infinity pool with sculptural architecture, lanterns, and soft wind-blown sand details.",LuxeDesertResortIcon,unisex,elite
+bg8,Gala Hall Spotlight,"Change the background to an opulent gala hall with chandeliers, blurred attendees, and spotlight beams aimed at the subject.",GalaHallSpotlightIcon,unisex,elite
+bg9,Futuristic Neon Tunnel,"Change the background to a high-fashion neon tunnel with animated light strips and fog for depth, keeping perspective aligned.",NeonTunnelIcon,unisex,elite
+bg10,Botanical Glass Atrium,"Change the background to a lush botanical glass atrium with misty light rays, rare plants, and reflective water features.",BotanicalAtriumIcon,unisex,elite

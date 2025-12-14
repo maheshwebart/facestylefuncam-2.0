@@ -1,0 +1,45 @@
+{
+  "name": "facestyle-cam-ai",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:payment": "node scripts/local-payment-server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "grok-proxy": "node proxy/grok-proxy.js",
+    "facecard-proxy": "node proxy/facecard-proxy.js",
+    "sync-presets": "node scripts/sync-presets.mjs",
+    "generate-gallery": "node scripts/generate-gallery.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.33.0",
+    "@netlify/functions": "^5.1.0",
+    "@paypal/checkout-server-sdk": "^1.0.3",
+    "@paypal/react-paypal-js": "^8.9.2",
+    "@types/canvas-confetti": "^1.9.0",
+    "canvas-confetti": "^1.9.4",
+    "express": "^5.1.0",
+    "firebase": "^12.3.0",
+    "firebase-admin": "^13.6.0",
+    "framer-motion": "^12.23.26",
+    "html2canvas": "^1.4.1",
+    "lucide-react": "^0.561.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.9.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-dropzone": "^14.3.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.13",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

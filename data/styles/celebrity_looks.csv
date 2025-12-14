@@ -1,0 +1,4 @@
+id,name,prompt,icon,gender,tier
+celeb_wrestler,Classic Wrestler Look,"Apply a classic pro-wrestler vibe: long wavy hair, intense stare, squared shoulders, gritty arena lighting, athletic fit.",StarIcon,unisex,starter
+celeb_rockstar,Rockstar Stage Look,"Style a high-energy rockstar presence: tousled mid-length hair, smoky stage lights, black leather jacket vibe, confident grin.",StarIcon,unisex,starter
+celeb_indian_wedding,Indian Wedding Look,"Create a regal Indian wedding look: rich ceremonial attire, polished groomed hair, subtle jewelry accents, warm golden lighting.",StarIcon,unisex,starter

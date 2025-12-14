@@ -1,0 +1,6 @@
+id,name,prompt,icon,gender,tier
+af1,Age rewind glow,"softly smooth fine lines, lift cheeks, and add a subtle youthful glow without altering identity",AgeRewindIcon,unisex,pro
+af2,Skin tone balance,"even out undertones, reduce redness, and deliver a consistent complexion that stays true to the subject",SkinToneBalanceIcon,unisex,pro
+af3,Cinematic color grade,"apply a cinematic teal-and-amber grade with gentle bloom lighting for a filmic portrait",CinematicAuraIcon,unisex,elite
+af4,Editorial matte blur,"add a high-fashion matte finish with selective background blur and clean contrast",EditorialMatteIcon,unisex,elite
+af5,Holographic glow,"blend iridescent highlights with soft iridescent rim light and controlled lens flare for a hero-shot effect",HolographicGlowIcon,unisex,elite

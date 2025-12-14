@@ -1,0 +1,16 @@
+id,name,prompt,icon,gender,tier
+hs1,Bob Cut,"give the person a classic bob cut hairstyle",BobCutIcon,female,starter
+hs2,Ponytail,"style the person's hair into a high ponytail",PonytailIcon,female,starter
+hs3,Long & Straight,"make the person's hair long and perfectly straight",LongStraightIcon,unisex,starter
+hs4,Pixie Cut,"give the person a short and chic pixie cut",PixieCutIcon,female,starter
+hs5,Shag,"give the person's hair a layered, shaggy haircut",ShagCutIcon,unisex,starter
+hs6,Braids,"style the person's hair into intricate braids",BraidsIcon,unisex,starter
+hs7,Updo,"style the person's hair into an elegant updo",UpdoIcon,female,starter
+hs8,Crew Cut,"give the person a classic short crew cut hairstyle",CrewCutIcon,male,starter
+hs9,Fade,"give the person a modern fade haircut with a clean, sharp look",FadeIcon,male,starter
+hs10,Quiff,"style the person's hair into a voluminous and stylish quiff",QuiffIcon,male,starter
+hs11,Diamond Halo Updo,"Style the subject with a couture-worthy halo updo. Build a smooth, voluminous bun wrapped in micro braids, weave diamond hair jewelry through the crown, and leave soft tendrils to frame the face. Maintain red-carpet lighting and flawless finishing spray sheen.",DiamondHaloUpdoIcon,female,elite
+hs12,Runway Glass Bob,"Transform the hair into a sleek, chin-length bob with a high-gloss wet look finish. Tuck one side behind the ear, add a mirrored cuff at the temple, and ensure precision-part lines with diffused fashion-week lighting.",RunwayGlassBobIcon,female,elite
+hs13,Architectural Sculpt Pixie,"Create an avant-garde pixie sculpted into aerodynamic ridges. Use satin sculpting gel, mirror-finish shine, and razor-clean nape detailing for an editorial silhouette under studio strobes.",ArchitecturalSculptPixieIcon,unisex,elite
+hs14,Imperial Braid Crown,"Craft a royal braid crown that loops around the head with gemstone pins at every quadrant. Keep the top smooth, braid tails tucked invisibly, and light with warm gala spotlights.",ImperialBraidCrownIcon,female,elite
+hs15,Velvet Ribbon Pony,"Style a high bubble ponytail wrapped with velvet ribbons and finished with Swarovski hair clips. Keep the hair ultra smooth, the bubbles evenly spaced, and add cinematic rim lighting.",VelvetRibbonPonyIcon,female,elite
